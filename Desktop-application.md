@@ -1,6 +1,6 @@
-# FAB-Gal desktop application for Windows, macOS and Linux
+# FAB-gal desktop application for Windows, macOS and Linux
 
-FAB-Gal is an interactive tool for the analysis of the
+FAB-gal is an interactive tool for the analysis of the
 senescence-associated X-Gal beta-galactosidase assay recorded using the
 natural fluorescence of the X-Gal product indigo in a wide-field
 fluorescence microscope, as described in [Tartiere et al](paper%20link).
@@ -9,7 +9,7 @@ fluorescence image of the SABGAL assay, and, optionally, the
 fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The
 interactive interface allows users to set thresholds and other settings
 and carry out measurements of individual files or run batch analyses of
-multiple images. This application is designed for running FAB-Gal in a 
+multiple images. This application is designed for running FAB-gal in a 
 reduce number of images, if you want to use our method in a large set of 
 images (more than 50) you may consider to use the [[Computational pipeline]] that we 
 have designed fo this purpose.
@@ -30,7 +30,7 @@ have designed fo this purpose.
 -[Quick start](#Quick-start)
 
 ## Download
-First of all download FAB-Gal desktop application for your operative system
+First of all download FAB-gal desktop application for your operative system
 
 Windows app
 
@@ -177,13 +177,36 @@ will displayed at the bottom of the app. The fields are:
 | CTFperNuclei | Average Corrected total fluorescence per nucleous |
 | Status | Success if no errors have been detected. Otherwise the error message of the app. |
 
-## Quick start
+$$
+\begin{aligned}
+\text{CTF per nuclei}
+&=
+\frac{\sum \text{RawIntDen} - \sum \text{NposPx} \times \text{Bckg MFI}}
+{\sum \text{Nuclei Count}}
+\end{aligned}
+$$
 
+$$
+\begin{aligned}
+\text{CTF per area}
+&=
+\frac{\sum \text{RawIntDen} - \sum \text{NposPx} \times \text{Bckg MFI}}
+{\sum \text{Area}}
+\end{aligned}
+$$
+
+⚠️ NOTE ⚠️: the columns with physical size information (Area and CTFperAreaUnit) will be computed only if pixel area was obtained from image metadata or manually introduced. Otherwise, these columns will appear as NA.
+
+
+## Quick start
 First of all open the app and select the directory were you store the images that you want to analyze.
 
 ### Background correction
-
 Before you start to analyze your experimental image, you should measure background intensity.
-You can easily do it using the app, loading a background image (image taken with the same settings
-but with no cells or debris) you only have to load an image with no cells or debries and set the 
-B-Gal threshold to 0. Thus, the app will prompt the mean background fluorescence at the bottom of the image, copy the value and paste it on its textbox.
+You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris) and using the **Get** button next to the background input field that will automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
+
+### Threshold adjustment
+After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the mean signal close to 0.
+
+⚠️ **NOTE** ⚠️: is not desirable to achieve 0 in your negative control because usually this implies setting a threshold that is to restrictive and will make you lose information. It is advisable to use also a positive control to determine a reasonable threshold and avoid this problem.
+
