@@ -27,6 +27,8 @@ have designed fo this purpose.
 
 -[Results section](#Results-section)
 
+-[Quick start](#Quick-start)
+
 ## Download
 First of all download FAB-Gal desktop application for your operative system
 
@@ -80,9 +82,9 @@ filter” button in the lateral panel (see below)
 </p>
 
 ## Side bar panel
-
-<img src="Help_images/clipboard-4090961768.png" align="center" style="float: left;"/>
-
+<p align="center">
+<img src="Help_images/clipboard-4090961768.png" align="center" />
+</p>
 The first section of the sidebar panel is the channel selection. The app
 will show you dropdown menus to select the channel for the nuclei and
 SAbGal images.
@@ -92,7 +94,7 @@ Next comes the section for **Nuclei segmentation**. You can move the
 image before segmentation (it can help with noisy images).
 
 The **“subtract background”** option can be very useful. It applies a
-balling roll algorithm (similar to the ImageJ subtract background) that
+rolling-ball algorithm (similar to the ImageJ subtract background) that
 helps when images have different density of nuclei or there is
 cytoplasmic halo. You will notice that if you enable this option, the
 thresholding will require further adjustment.
@@ -174,3 +176,14 @@ will displayed at the bottom of the app. The fields are:
 | Nuclei_Count | Number of detected nuclei |
 | CTFperNuclei | Average Corrected total fluorescence per nucleous |
 | Status | Success if no errors have been detected. Otherwise the error message of the app. |
+
+## Quick start
+
+First of all open the app and select the directory were you store the images that you want to analyze.
+
+### Background correction
+
+Before you start to analyze your experimental image, you should measure background intensity.
+You can easily do it using the app, loading a background image (image taken with the same settings
+but with no cells or debris) you only have to load an image with no cells or debries and set the 
+B-Gal threshold to 0. Thus, the app will prompt the mean background fluorescence at the bottom of the image, copy the value and paste it on its textbox.
