@@ -9,14 +9,22 @@ fluorescence image of the SABGAL assay, and, optionally, the
 fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The
 interactive interface allows users to set thresholds and other settings
 and carry out measurements of individual files or run batch analyses of
-multiple images.
+multiple images. This application is designed for running FAB-Gal in a 
+reduce number of images, if you want to use our method in a large set of 
+images (more than 50) you may consider to use the [[Computational pipeline]] that we 
+have designed fo this purpose.
 
 ## Contents
 -[Download](#Download)
+
 -[Input files section](#Input-files-section)
+
 -[Image display section](#Image-isplay-section)
+
 -[Side bar panel](#Side-bar-panel)
+
 -[Single image and batch analysis](#Single-image-and-batch-analysis)
+
 -[Results section](#Results-section)
 
 ## Download
@@ -72,9 +80,9 @@ filter” button in the lateral panel (see below)
 </p>
 
 ## Side bar panel
-<p align="left">
-<img src="Help_images/clipboard-4090961768.png" align="center" />
-</p>
+
+<img src="Help_images/clipboard-4090961768.png" align="center" style="float: left;"/>
+
 The first section of the sidebar panel is the channel selection. The app
 will show you dropdown menus to select the channel for the nuclei and
 SAbGal images.

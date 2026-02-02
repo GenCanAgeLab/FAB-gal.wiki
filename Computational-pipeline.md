@@ -1,0 +1,4 @@
+# Computational pipeline
+
+FAB-Gal pipeline reads the TIFF images and calculates the raw integrated density, the positive and total pixels and the total area of the far-red channel after applying a threshold defined by the user using a negative control (unstained cells). Then, if working with culture cells, it applies a subtract background transformation to the nuclei channel (set by default but optional) and uses it as input for BiaPy, a deep learning algorithm that segmentates nuclei. Finally, these data are used to calculate CTF per nuclei (culture cells) or CTF per area (tissue sections) of each image. However, as mentioned before when working with technical replicates (e.g. several phtos of the same well) we recommend to compute CTF per nuclei at the biological replicate level (e.g each well) to mitigate the effect of possible outlier values proceeding from images with low numbers of cells.
+
