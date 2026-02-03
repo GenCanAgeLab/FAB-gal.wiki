@@ -38,7 +38,7 @@ Linux app
 
 Here we describe the different functionalities of FAB-gal app
 
-## Input files section
+### Input files section
 <p align="center">
 <img src="Help_images/clipboard-1984726604.png"/>
 </p>
@@ -52,7 +52,7 @@ in the “Filter files (Regex)” field to select a subset of your files
 (e.g. \*.tif). To start interacting with your images, select a single
 file from the dropdown menu.
 
-## Image display section
+### Image display section
 <p align="center">
 <img src="Help_images/clipboard-2478083132.png"/>
 </p>
@@ -81,7 +81,7 @@ filter” button in the lateral panel (see below)
 <img src="Help_images/clipboard-3749568750.png" align="center" />
 </p>
 
-## Side bar panel
+### Side bar panel
 <p align="center">
 <img src="Help_images/clipboard-4090961768.png" align="center" />
 </p>
@@ -139,7 +139,7 @@ without cells and debri) to find this value. As a helper, the “**Get**”
 button extract the MFI from a background image that is loaded in the
 app.
 
-## Single image and batch analysis
+### Single image and batch analysis
 <p align="center">
 <img src="Help_images/clipboard-3906508211.png" align="center" />
 </p>
@@ -155,7 +155,7 @@ If you are happy with the results, you can click on “**Run for all
 images**” and the app will start measuring all files with the current
 settings.
 
-## Results section
+### Results section
 <p align="center">
 <img src="Help_images/clipboard-229873446.png" align="center" />
 </p>
