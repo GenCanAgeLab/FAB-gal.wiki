@@ -12,18 +12,19 @@ reduce number of images, if you want to use our method in a large set of
 images (more than 50) you may consider to use the [[Computational pipeline]] that we 
 have designed fo this purpose.
 
+- [⬇️ Download](#⬇️-Download)
 
+- [📝 User guide](#📝-User-guide)
+    - [Input files section](#Input-files-section)
+    - [Image display section](#Image-isplay-section)
+    - [Side bar panel](#Side-bar-panel)
+    - [Single image and batch analysis](#Single-image-and-batch-analysis)
+    - [Results section](#Results-section)
 
-[⬇️ Download](#⬇️-Download)
-
-[📝 User guide](#📝-User-guide)
-    [Input files section](#Input-files-section)
-    [Image display section](#Image-isplay-section)
-    [Side bar panel](#Side-bar-panel)
-    [Single image and batch analysis](#Single-image-and-batch-analysis)
-    [Results section](#Results-section)
-
-[🚀 Quick start](#🚀-Quick-start)
+- [🚀 Quick start](#🚀-Quick-start)
+    - [Backgorund correction](#background-correction)
+    - [Threshold adjustment](#threshold-adjustment)
+    - [Execution](#execution)
 
 ## ⬇️ Download
 First of all download FAB-gal desktop application for your operative system
@@ -124,7 +125,7 @@ previsualization.
 Finally, the last section of the sidebar panel is dedicated for analysis
 options. In the first field, **“Pixel Area (in microns^2)”**, you can
 introduce the pixel area in squared microns, if you know it. You can
-also use the “**Get**” button to try to extract it from the image
+also use the **“Get”** button to try to extract it from the image
 metadata, but it does not always work, since each writer populate the
 metadata differently. If that does not work, you can use FIJI-ImageJ and
 find the pixel width and height under Image\>properties. The pixel area
@@ -135,7 +136,7 @@ fluorescence intensity)**”. This value (default is zero) is subtracted
 from the total fluorescence intensity of your experimental images to
 calculate the corrected total intensity (CTF). You should use a
 background image (a picture taken with the same settings in an area
-without cells and debri) to find this value. As a helper, the “**Get**”
+without cells and debri) to find this value. As a helper, the **“Get”**
 button extract the MFI from a background image that is loaded in the
 app.
 
@@ -144,15 +145,14 @@ app.
 <img src="Help_images/clipboard-3906508211.png" align="center" />
 </p>
 
-Once you have your settings set, you can click on “**Measure**” to
+Once you have your settings set, you can click on **“Measure”** to
 process the current image. A result table will be shown bellow the image
 display section. You can now select another file from the dropdown and
-press “Measure” again to run the same settings. The measurement will be
+press **“Measure”** again to run the same settings. The measurement will be
 added to the previous results. If you want to clear the table, use the
 reset button.
 
-If you are happy with the results, you can click on “**Run for all
-images**” and the app will start measuring all files with the current
+If you are happy with the results, you can click on **“Run for all images”** and the app will start measuring all files with the current
 settings.
 
 ### Results section
@@ -203,10 +203,13 @@ First of all open the app and select the directory were you store the images tha
 
 ### Background correction
 Before you start to analyze your experimental image, you should measure background intensity.
-You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris) and using the **Get** button next to the background input field that will automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
+You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris) and using the **“Get”** button next to the background input field that will automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
 
 ### Threshold adjustment
 After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the mean signal close to 0.
 
 ⚠️ **NOTE** ⚠️: is not desirable to achieve 0 in your negative control because usually this implies setting a threshold that is to restrictive and will make you lose information. It is advisable to use also a positive control to determine a reasonable threshold and avoid this problem.
+
+### Execution
+Once you have set nuclei and b-gal thresholds you just have to click on **“Measure”** to run FAB-gal in your current image or click on **“Run for all images”** and save your results
 
