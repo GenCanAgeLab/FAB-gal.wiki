@@ -1,10 +1,10 @@
 FAB-gal pipeline is a computational workflow designed for those users willing to apply FAB-gal to a large number of images or/and for users that have computanional skills. Here we provide a Jupyter notebook that enables for a fast and more customable execution of FAB-gal.
 
-- [🧩 How does it work?](#🧩-How-does-it-work)
+- [🧩 How does it work?](#-how-does-it-work)
 
-- [🛠️ Installation](#🛠️-Instalation)
+- [🛠️ Installation](#️-installation)
 
-- [🚀 Quick start](#🚀-Quick-start)
+- [🚀 Quick start](#-how-does-it-work)
 
 ## 🧩 How does it work?
 

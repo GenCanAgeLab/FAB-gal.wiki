@@ -12,16 +12,16 @@ reduce number of images, if you want to use our method in a large set of
 images (more than 50) you may consider to use the [[Computational pipeline]] that we 
 have designed fo this purpose.
 
-- [⬇️ Download](#⬇️-Download)
+- [⬇️ Download](#️-download)
 
-- [📝 User guide](#📝-User-guide)
+- [📝 User guide](#-user-guide)
     - [Input files section](#Input-files-section)
     - [Image display section](#Image-isplay-section)
     - [Side bar panel](#Side-bar-panel)
     - [Single image and batch analysis](#Single-image-and-batch-analysis)
     - [Results section](#Results-section)
 
-- [🚀 Quick start](#🚀-Quick-start)
+- [🚀 Quick start](#-quick-start)
     - [Backgorund correction](#background-correction)
     - [Threshold adjustment](#threshold-adjustment)
     - [Execution](#execution)
@@ -201,12 +201,12 @@ $$
 ## 🚀 Quick start
 First of all open the app and select the directory were you store the images that you want to analyze.
 
-### Background correction
+### Calculate B-gal background fluorescence
 Before you start to analyze your experimental image, you should measure background intensity.
 You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris) and using the **“Get”** button next to the background input field that will automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
 
 ### Threshold adjustment
-After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the mean signal close to 0.
+After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the percentage of selected area close to 0.
 
 ⚠️ **NOTE** ⚠️: is not desirable to achieve 0 in your negative control because usually this implies setting a threshold that is to restrictive and will make you lose information. It is advisable to use also a positive control to determine a reasonable threshold and avoid this problem.
 
