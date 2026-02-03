@@ -1,2 +1,2 @@
-# Frequent Asked Questions
+There are not FAQs yet
 

@@ -1,5 +1,3 @@
-# FAB-gal desktop application for Windows, macOS and Linux
-
 FAB-gal is an interactive tool for the analysis of the
 senescence-associated X-Gal beta-galactosidase assay recorded using the
 natural fluorescence of the X-Gal product indigo in a wide-field
@@ -14,22 +12,18 @@ reduce number of images, if you want to use our method in a large set of
 images (more than 50) you may consider to use the [[Computational pipeline]] that we 
 have designed fo this purpose.
 
-## Contents
-[⬇️ Download](#Download)
 
-[📝 User guide](#User-guide)
 
+[⬇️ Download](#⬇️-Download)
+
+[📝 User guide](#📝-User-guide)
     [Input files section](#Input-files-section)
-
     [Image display section](#Image-isplay-section)
-
     [Side bar panel](#Side-bar-panel)
-
     [Single image and batch analysis](#Single-image-and-batch-analysis)
-
     [Results section](#Results-section)
 
-[🚀 Quick start](#Quick-start)
+[🚀 Quick start](#🚀-Quick-start)
 
 ## ⬇️ Download
 First of all download FAB-gal desktop application for your operative system
