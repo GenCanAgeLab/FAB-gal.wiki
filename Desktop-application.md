@@ -15,21 +15,23 @@ images (more than 50) you may consider to use the [[Computational pipeline]] tha
 have designed fo this purpose.
 
 ## Contents
--[Download](#Download)
+[⬇️ Download](#Download)
 
--[Input files section](#Input-files-section)
+[📝 User guide](#User-guide)
 
--[Image display section](#Image-isplay-section)
+    [Input files section](#Input-files-section)
 
--[Side bar panel](#Side-bar-panel)
+    [Image display section](#Image-isplay-section)
 
--[Single image and batch analysis](#Single-image-and-batch-analysis)
+    [Side bar panel](#Side-bar-panel)
 
--[Results section](#Results-section)
+    [Single image and batch analysis](#Single-image-and-batch-analysis)
 
--[Quick start](#Quick-start)
+    [Results section](#Results-section)
 
-## Download
+[🚀 Quick start](#Quick-start)
+
+## ⬇️ Download
 First of all download FAB-gal desktop application for your operative system
 
 Windows app
@@ -37,6 +39,10 @@ Windows app
 MacOs app
 
 Linux app
+
+## 📝 User guide
+
+Here we describe the different functionalities of FAB-gal app
 
 ## Input files section
 <p align="center">
@@ -198,7 +204,7 @@ $$
 ⚠️ NOTE ⚠️: the columns with physical size information (Area and CTFperAreaUnit) will be computed only if pixel area was obtained from image metadata or manually introduced. Otherwise, these columns will appear as NA.
 
 
-## Quick start
+## 🚀 Quick start
 First of all open the app and select the directory were you store the images that you want to analyze.
 
 ### Background correction
