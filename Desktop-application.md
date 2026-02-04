@@ -22,7 +22,7 @@ have designed fo this purpose.
     - [Results section](#Results-section)
 
 - [🚀 Quick start](#-quick-start)
-    - [Backgorund correction](#background-correction)
+    - [B-gal background fluorescence calculation](#b-gal-background-fluorescence-calculation)
     - [Threshold adjustment](#threshold-adjustment)
     - [Execution](#execution)
 
@@ -201,7 +201,7 @@ $$
 ## 🚀 Quick start
 First of all open the app and select the directory were you store the images that you want to analyze.
 
-### Calculate B-gal background fluorescence
+### B-gal background fluorescence calculation
 Before you start to analyze your experimental image, you should measure background intensity.
 You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris) and using the **“Get”** button next to the background input field that will automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
 
