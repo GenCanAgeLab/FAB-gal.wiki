@@ -80,7 +80,7 @@ The number of the channel corresponding to b-gal signal. The first channel is 0.
 β-Gal mean fluorescence intensity of a background image. If `None`, FAB-gal will try to get it from `backgr_img`. If `backgr_img` is also `None`, then it will print a warning and not compute CTF.
 
 - **backgr_img**:\
-Name of the image (with no cells and no debri) store in `input_folder` used to calculate the background mean intensity if no `backgr_val` is entered. If both `backgr_val` and `backgr_img` are `None`, it will print a warning and not compute neither CTF/nuclei nor CTF/area (see **results** section).
+Name of the image (with no cells and no debris) store in `input_folder` used to calculate the background mean intensity if no `backgr_val` is entered. If both `backgr_val` and `backgr_img` are `None`, it will print a warning and not compute neither CTF/nuclei nor CTF/area (see **results** section).
 
 - **bgal_th**:\
 Minimum value of B-gal stain signal to be considered positive. It should be set using a negative control (unstained image, inspected using e.g. ImageJ) and it corrects for cell autofluorescence. It is also advisable to use a positive control to avoid setting a threshold too restrictive.
@@ -110,5 +110,5 @@ Once you have set all parameters, you simply have to run the `run_fabgal` functi
 ### Results
 The results of FAB-gal pipeline will be stored in a folder named `results_{experiment_name}` in the `out_path` defined by the user. In this folder you will find:
 
-### Example image
+### Example images
 To get familiar with the FAB-gal pipeline, you can test it with the example images provided in the `Example_images` folder and the `img_ind.tsv`. This example image is a culture cell image with 3 channels: 0 nuclei (Hoechst), 1 b-gal (far-red) and 2 brightfield.
