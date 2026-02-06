@@ -76,7 +76,7 @@ The number of the channel corresponding to b-gal signal. The first channel is 0.
 
 #### B-gal parameters
 
-- **backgr_val**:\ 
+- **backgr_val**:\
 β-Gal mean fluorescence intensity of a background image. If `None`, FAB-gal will try to get it from `backgr_img`. If `backgr_img` is also `None`, then it will print a warning and not compute CTF.
 
 - **backgr_img**:\
