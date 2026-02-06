@@ -15,7 +15,7 @@ FAB-gal pipeline reads TIFF images containing at least the far-red channel (b-ga
 For running FAB-gal pipeline you should download the [Python folder](https://github.com/antotartier/FAB-Gal/tree/main/Python) from the github repository. Then, you should create the necessary environment for FAB-gal using conda, mamba or miniforge.
 
 ```Bash
-conda env create -f FABGal-env-yml
+conda env create -f FABGal-env.yml
 ```
 
 ## 🚀 Quick start
