@@ -1,30 +1,16 @@
-FAB-gal is an interactive tool for the analysis of the
-senescence-associated X-Gal beta-galactosidase assay recorded using the
-natural fluorescence of the X-Gal product indigo in a wide-field
-fluorescence microscope, as described in [Tartiere et al](paper%20link).
-This tool expects single or multichannel tiff files containing the
-fluorescence image of the SABGAL assay, and, optionally, the
-fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The
-interactive interface allows users to set thresholds and other settings
-and carry out measurements of individual files or run batch analyses of
-multiple images. This application is designed for running FAB-gal in a 
-reduce number of images, if you want to use our method in a large set of 
-images (more than 50) you may consider to use the [[Computational pipeline]] that we 
-have designed fo this purpose.
+FAB-gal is an interactive tool for the analysis of the senescence-associated X-Gal beta-galactosidase assay recorded using the natural fluorescence of the X-Gal product indigo in a wide-field fluorescence microscope, as described in [Tartiere et al](paper%20link). This tool expects single or multichannel tiff files containing the fluorescence image of the SABGAL assay, and, optionally, the fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The interactive interface allows users to set thresholds and other settings and carry out measurements of individual files or run batch analyses of multiple images. This application is designed for running FAB-gal in a reduce number of images, if you want to use our method in a large set of images (more than 50) you may consider to use the [Computational pipeline]] that we have designed fo this purpose.
 
 - [⬇️ Download](#️-download)
-
 - [📝 User guide](#-user-guide)
-    - [Input files section](#Input-files-section)
-    - [Image display section](#Image-isplay-section)
-    - [Side bar panel](#Side-bar-panel)
-    - [Single image and batch analysis](#Single-image-and-batch-analysis)
-    - [Results section](#Results-section)
-
+  - [Input files section](#input-files-section)
+  - [Image display section](#image-display-section)
+  - [Side bar panel](#side-bar-panel)
+  - [Single image and batch analysis](#single-image-and-batch-analysis)
+  - [Results section](#results-section)
 - [🚀 Quick start](#-quick-start)
-    - [B-gal background fluorescence calculation](#b-gal-background-fluorescence-calculation)
-    - [Threshold adjustment](#threshold-adjustment)
-    - [Execution](#execution)
+  - [B-gal background fluorescence calculation](#b-gal-background-fluorescence-calculation)
+  - [Threshold adjustment](#threshold-adjustment)
+  - [Execution](#execution)
 
 ## ⬇️ Download
 First of all download FAB-gal desktop application for your operative system
@@ -41,127 +27,69 @@ Here we describe the different functionalities of FAB-gal app
 
 ### Input files section
 <p align="center">
-<img src="Help_images/clipboard-1984726604.png"/>
+<img src="Help_images/input_section.png"/>
 </p>
 
-To start using this tool, first use the browse button to select a local
-folder from your computer containing your image files. The app will scan
-the folder and display your image files in the dropdown field “Choose a
-file”. Additionally, you can introduce a
-[regex](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/regex)
-in the “Filter files (Regex)” field to select a subset of your files
-(e.g. \*.tif). To start interacting with your images, select a single
-file from the dropdown menu.
+To start using this tool, first use the browse button to select a local folder from your computer containing your image files. The app will scan the folder and display your image files in the dropdown field “Choose a file”. Additionally, you can introduce a [regex](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/regex) in the “Filter files (Regex)” field to select a subset of your files (e.g. \*.tif). To start interacting with your images, select a single file from the dropdown menu.
 
 ### Image display section
 <p align="center">
-<img src="Help_images/clipboard-2478083132.png"/>
+<img src="Help_images/display_section.png"/>
 </p>
-Once a file is selected, the individual channels will be shown on the
-“display and thresholding section”. By default, if the file has at least
-two channels, channel 1 will be considered the nuclei marker and channel
-2 will be considered the SABGAL image, but you can change this in the
-lateral panel (see bellow). This section also includes sliders to
-interactively set a threshold. By default, no threshold is selected and
-the original image channels are shown (in grayscale).
 
-Once the user starts moving the sliders, the display will update and
-show the positively selected areas (in white over black background).
-Users can use the “Auto” button to guess the best threshold using the
-otsu method, but fine tuning using the sliders will be required in most
-cases.
+Once a file is selected, the individual channels will be shown on the “display and thresholding section”. By default, if the file has at least two channels, channel 1 will be considered the nuclei marker and channel 2 will be considered the SABGAL image, but you can change this in the lateral panel (see bellow).
 
-The following image shows an example after using the auto threshold
-options for both channels. As you can see, below the SABGAL image some
-statistics are displayed: the intensity value of the pixel under the
-cursor, the MFI (mean fluorescence intensity of the whole image) and
-Sel_area (percentage of selected area by the threshold). The nuclei
-channel does not show any statistics until the user press the “Count and
-filter” button in the lateral panel (see below)
+The left image is dedicated to the nuclei channel (if present), while the right panel is for the SAbGal channel. Below the SAbGal image, some descriptive statistics of the displayed area are shown: the mean fluorescence intensity (MFI) and the percentage of the positively selected area (Sel_Area) by the current threshold settings (default to the whole histogram, so 100% at the beginning). The nuclei panel will also show the number of detected nuclei once the user set a threshold and click "Count and filter".
+
+
+The user can zoom on the images using a rectangular selection. The zoom selection will apply to both channels and can be resetted by clicking on any of the "Reset" buttons below the images. 
+
+
+On top of each image there is an slider to interactively set a threshold of intensities to call positive areas. By default, no threshold is selected and the original image channels are shown (in grayscale).Once the user starts moving the sliders, the display will update and show the positively selected areas (in white over black background).Users can use the “Auto” button to guess the best threshold using the otsu method, but fine tuning using the sliders will be required in most cases.
+
+The following image shows an example after using the auto threshold options for both channels. 
+
 <p align="center">
-<img src="Help_images/clipboard-3749568750.png" align="center" />
+<img src="Help_images/display_section_th.png" align="center" />
 </p>
 
 ### Side bar panel
 <p align="center">
-<img src="Help_images/clipboard-4090961768.png" align="center" />
+<img src="Help_images/sidebarpanel.png" align="center" />
 </p>
-The first section of the sidebar panel is the channel selection. The app
-will show you dropdown menus to select the channel for the nuclei and
-SAbGal images.
+The first section of the sidebar panel is the channel selection. The app will show you dropdown menus to select the channel for the nuclei and SAbGal images.
 
-Next comes the section for **Nuclei segmentation**. You can move the
-**“Gaussian blur”** slider to apply a blur of that radius to the nuclei
-image before segmentation (it can help with noisy images).
+Next comes the section for **Nuclei segmentation**. The **“subtract background”** option can be very useful. It applies the ImageJ rolling-ball algorithm that helps when images have different density of nuclei or there is cytoplasmic halo. You will notice that if you enable this option, the thresholding will require further adjustment.
 
-The **“subtract background”** option can be very useful. It applies a
-rolling-ball algorithm (similar to the ImageJ subtract background) that
-helps when images have different density of nuclei or there is
-cytoplasmic halo. You will notice that if you enable this option, the
-thresholding will require further adjustment.
+Once you have set the nuclei options and a proper threshold, press **“Count and filter”** to run the nuclei segmentation previsualization. The nuclei will display now with color labels to help distinguishing individual objects, and the number of detected nuclei will be displayed bellow the nuclei image.
 
-Once you have set the nuclei options and a proper threshold, press
-**“Count and filter”** to run the nuclei segmentation previsualization.
-The nuclei will display now with color labels to help distinguishing
-individual objects, and the number of detected nuclei will be displayed
-bellow the nuclei image.
+Sometimes there are nuclei clumps or small fragments detected as nuclei. Use the Area (number of pixels) slider to filter out those artifacts. You will see that the nuclei count update in real time. Finally, by default, incomplete cells in the edges of the image can be filtered out, if you enable the **“Remove on edges”** check option.
 
-Sometimes there are nuclei clumps or small fragments detected as nuclei.
-Use the Area (number of pixels) slider to filter out those artifacts.
-You will see that the nuclei count update in real time. Finally, by
-default, incomplete cells in the edges of the image are filtered out,
-but you can include them if you disable the **“Remove on edges”** check
-option.
+This image below represents the result after click “Count and filter”. If you modify the threshold or press reset, the app will display again the thresholded (black and white) image (just for speeding up interactivity). Press again “Count and filter” to see the segmentation previsualization. 
 
-This image below represents the result after click “Count and filter”.
-If you modify the threshold or press reset, the app will display again
-the thresholded (black and white) image (just for speeding up
-interactivity). Press again “Count and filter” to see the segmentation
-previsualization.
 <p align="center">
-<img src="Help_images/clipboard-1235689510.png" align="center" />
+<img src="Help_images/display_section_sg.png" align="center" />
 </p>
 
-Finally, the last section of the sidebar panel is dedicated for analysis
-options. In the first field, **“Pixel Area (in microns^2)”**, you can
-introduce the pixel area in squared microns, if you know it. You can
-also use the **“Get”** button to try to extract it from the image
-metadata, but it does not always work, since each writer populate the
-metadata differently. If that does not work, you can use FIJI-ImageJ and
-find the pixel width and height under Image\>properties. The pixel area
-is the product of the pixel’s width and height.
+Finally, the last section of the sidebar panel is dedicated for analysis options. In the first field, **“Pixel Area (in microns^2)”**, you can introduce the pixel area in squared microns, if you know it. You can also use the **“Get”** button to try to extract it from the image metadata, but it does not always work, since each writer populate the metadata differently. If that does not work, you can use FIJI-ImageJ and find the pixel width and height under Image\>properties. The pixel area is the product of the pixel’s width and height.
 
-Another important field in this section is the “**Background MFI (mean
-fluorescence intensity)**”. This value (default is zero) is subtracted
-from the total fluorescence intensity of your experimental images to
-calculate the corrected total intensity (CTF). You should use a
-background image (a picture taken with the same settings in an area
-without cells and debri) to find this value. As a helper, the **“Get”**
-button extract the MFI from a background image that is loaded in the
-app.
+Another important field in this section is the “**Background MFI (mean fluorescence intensity)**”. This value (default to none) is subtracted from the total fluorescence intensity of your experimental images to calculate the corrected total intensity (CTF). The MFI is shown below the image, but as a helper, the **“Get”** button extract the MFI from the current SAbGAL channel loaded in the app. You have two options to find the background MFI. You can use a background image (a picture taken with the same settings in an area without cells and debri) to find this value. Or you can zoom in the app to an area without cells and click the "Get" button or write down the MFI displayed below the image. 
 
 ### Single image and batch analysis
 <p align="center">
-<img src="Help_images/clipboard-3906508211.png" align="center" />
+<img src="Help_images/Measure_section.png" align="center" />
 </p>
 
-Once you have your settings set, you can click on **“Measure”** to
-process the current image. A result table will be shown bellow the image
-display section. You can now select another file from the dropdown and
-press **“Measure”** again to run the same settings. The measurement will be
-added to the previous results. If you want to clear the table, use the
-reset button.
+Once you have your settings set, you can click on **“Measure”** to process the current image. A result table will be shown bellow the image display section. You can now select another file from the dropdown and press **“Measure”** again to run the same settings. The measurement will be added to the previous results. If you want to clear the table, use the reset button.
 
-If you are happy with the results, you can click on **“Run for all images”** and the app will start measuring all files with the current
-settings.
+If you are happy with the results, you can click on **“Run for all images”** and the app will start measuring all files with the current settings.
 
 ### Results section
 <p align="center">
-<img src="Help_images/clipboard-229873446.png" align="center" />
+<img src="Help_images/Results_measure.png" align="center" />
 </p>
 
-If you use the “Measure” or “Run for all images” buttons, a result table
-will displayed at the bottom of the app. The fields are:
+If you use the “Measure” or “Run for all images” buttons, a result table will displayed at the bottom of the app. The fields are:
 
 |  |  |
 |------------------------------------|------------------------------------|
@@ -202,11 +130,10 @@ $$
 First of all open the app and select the directory were you store the images that you want to analyze.
 
 ### B-gal background fluorescence calculation
-Before you start to analyze your experimental image, you should measure background intensity.
-You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris) and using the **“Get”** button next to the background input field that will automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
+Before you start to analyze your experimental image, you should measure background intensity. You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris), or zooming to an area without cells or artifacts, and using the **“Get”** button next to the background input field to automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
 
 ### Threshold adjustment
-After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the percentage of selected area close to 0.
+After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the percentage of selected area close to 0 (this value is displayed below the image).
 
 ⚠️ **NOTE** ⚠️: is not desirable to achieve 0 in your negative control because usually this implies setting a threshold that is to restrictive and will make you lose information. It is advisable to use also a positive control to determine a reasonable threshold and avoid this problem.
 
