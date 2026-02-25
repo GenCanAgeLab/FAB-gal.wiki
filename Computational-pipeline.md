@@ -108,7 +108,7 @@ Radius of subtract background algorithm to be used if `apply_subtract_background
 Path to BiaPy YAML configuration file (`instance_segmentation.yaml`). It can be modified if necessary (for further information check [BiaPy documentation](https://biapy.readthedocs.io/en/latest/)).
 
 - **gpu**:\
-If your compputer has GPU, the number identifying your GPU unit
+If your computer has GPU, the number identifying your GPU unit
 
 - **keep_masks**:\
  If `True`, masks from BiaPy nuclei quantification will be kept in the results folder.

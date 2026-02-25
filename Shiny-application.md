@@ -1,4 +1,4 @@
-FAβ-gal is an interactive tool for the analysis of the senescence-associated X-Gal beta-galactosidase assay recorded using the natural fluorescence of the X-Gal product indigo in a wide-field fluorescence microscope, as described in [Tartiere et al](paper%20link). This tool expects single or multichannel tiff files containing the fluorescence image of the SABGAL assay, and, optionally, the fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The interactive interface allows users to set thresholds and other settings and carry out measurements of individual files or run batch analyses of multiple images. This application is designed for running FAβ-gal in a reduce number of images, if you want to use our method in a large set of images (more than 50) you may consider to use the [Computational pipeline]] that we have designed fo this purpose.
+FAβ-gal is an interactive tool for the analysis of the senescence-associated X-Gal beta-galactosidase assay recorded using the natural fluorescence of the X-Gal product indigo in a wide-field fluorescence microscope, as described in [Tartiere et al](paper%20link). This tool expects single or multichannel tiff files containing the fluorescence image of the SA-β-gal assay, and, optionally, the fluorescence image of a nuclear marker (e.g. DAPI or Hoechst). The interactive interface allows users to set thresholds and other settings and carry out measurements of individual files or run batch analyses of multiple images. This application is designed for running FAβ-gal in a reduce number of images, if you want to use our method in a large set of images (more than 50) you may consider to use the [Computational pipeline] that we have designed fo this purpose.
 
 - [⬇️ Download](#️-download)
 - [📝 User guide](#-user-guide)
@@ -13,13 +13,8 @@ FAβ-gal is an interactive tool for the analysis of the senescence-associated X-
   - [Execution](#execution)
 
 ## ⬇️ Download
-First of all download FAβ-gal desktop application for your operative system
+First of all download and install [R and RStudio](https://posit.co/download/rstudio-desktop/) if you do not have them already installed in your computer. Then, download [FAβ-gal repository](https://github.com/GenCanAgeLab/FAB-gal).
 
-Windows app
-
-MacOs app
-
-Linux app
 
 ## 📝 User guide
 
@@ -37,12 +32,12 @@ To start using this tool, first use the browse button to select a local folder f
 <img src="Help_images/display_section.png"/>
 </p>
 
-Once a file is selected, the individual channels will be shown on the “display and thresholding section”. By default, if the file has at least two channels, channel 1 will be considered the nuclei marker and channel 2 will be considered the SABGAL image, but you can change this in the lateral panel (see bellow).
+Once a file is selected, the individual channels will be shown on the “display and thresholding section”. By default, if the file has at least two channels, channel 1 will be considered the nuclei marker and channel 2 will be considered the SA-β-gal image, but you can change this in the lateral panel (see bellow).
 
-The left image is dedicated to the nuclei channel (if present), while the right panel is for the SAbGal channel. Below the SAbGal image, some descriptive statistics of the displayed area are shown: the mean fluorescence intensity (MFI) and the percentage of the positively selected area (Sel_Area) by the current threshold settings (default to the whole histogram, so 100% at the beginning). The nuclei panel will also show the number of detected nuclei once the user set a threshold and click "Count and filter".
+The left image is dedicated to the nuclei channel (if present), while the right panel is for the SA-β-gal channel. Below the SA-β-gal image, some descriptive statistics of the displayed area are shown: the mean fluorescence intensity (MFI) and the percentage of the positively selected area (Sel_Area) by the current threshold settings (default to the whole histogram, so 100% at the beginning). The nuclei panel will also show the number of detected nuclei once the user set a threshold and click "Count and filter".
 
 
-The user can zoom on the images using a rectangular selection. The zoom selection will apply to both channels and can be resetted by clicking on any of the "Reset" buttons below the images. 
+The user can zoom on the images using a rectangular selection. The zoom selection will apply to both channels and can be reset by clicking on any of the "Reset" buttons below the images. 
 
 
 On top of each image there is an slider to interactively set a threshold of intensities to call positive areas. By default, no threshold is selected and the original image channels are shown (in grayscale).Once the user starts moving the sliders, the display will update and show the positively selected areas (in white over black background).Users can use the “Auto” button to guess the best threshold using the otsu method, but fine tuning using the sliders will be required in most cases.
@@ -57,7 +52,7 @@ The following image shows an example after using the auto threshold options for 
 <p align="center">
 <img src="Help_images/sidebarpanel.png" align="center" />
 </p>
-The first section of the sidebar panel is the channel selection. The app will show you dropdown menus to select the channel for the nuclei and SAbGal images.
+The first section of the sidebar panel is the channel selection. The app will show you dropdown menus to select the channel for the nuclei and SA-β-gal images.
 
 Next comes the section for **Nuclei segmentation**. The **“subtract background”** option can be very useful. It applies the ImageJ rolling-ball algorithm that helps when images have different density of nuclei or there is cytoplasmic halo. You will notice that if you enable this option, the thresholding will require further adjustment.
 
@@ -73,7 +68,7 @@ This image below represents the result after click “Count and filter”. If yo
 
 Finally, the last section of the sidebar panel is dedicated for analysis options. In the first field, **“Pixel Area (in microns^2)”**, you can introduce the pixel area in squared microns, if you know it. You can also use the **“Get”** button to try to extract it from the image metadata, but it does not always work, since each writer populate the metadata differently. If that does not work, you can use FIJI-ImageJ and find the pixel width and height under Image\>properties. The pixel area is the product of the pixel’s width and height.
 
-Another important field in this section is the “**Background MFI (mean fluorescence intensity)**”. This value (default to none) is subtracted from the total fluorescence intensity of your experimental images to calculate the corrected total intensity (CTF). The MFI is shown below the image, but as a helper, the **“Get”** button extract the MFI from the current SAbGAL channel loaded in the app. You have two options to find the background MFI. You can use a background image (a picture taken with the same settings in an area without cells and debri) to find this value. Or you can zoom in the app to an area without cells and click the "Get" button or write down the MFI displayed below the image. 
+Another important field in this section is the “**Background MFI (mean fluorescence intensity)**”. This value (default to none) is subtracted from the total fluorescence intensity of your experimental images to calculate the corrected total intensity (CTF). The MFI is shown below the image, but as a helper, the **“Get”** button extract the MFI from the current SA-β-gal channel loaded in the app. You have two options to find the background MFI. You can use a background image (a picture taken with the same settings in an area without cells and debri) to find this value. Or you can zoom in the app to an area without cells and click the "Get" button or write down the MFI displayed below the image. 
 
 ### Single image and batch analysis
 <p align="center">
@@ -96,11 +91,11 @@ If you use the “Measure” or “Run for all images” buttons, a result table
 | File | Filename |
 | NimagePx | Total number of pixels of your image |
 | Area | Image area in squared micrometers (if pixel size was provided) |
-| NposPx | Number of positive (selected) pixels for the SABGal channel |
-| RawIntDen | Sum of pixel intensities of positive pixels for SABGAL staining |
+| NposPx | Number of positive (selected) pixels for the SA-β-gal channel |
+| RawIntDen | Sum of pixel intensities of positive pixels for SA-β-gal staining |
 | Bckg_MFI | Background MFI used in the calculation (supplied by the user) |
 | CTFperAreaPixel | Corrected total fluorescence per area (in pixels) |
-| CTFperAreaUnit | Corrected total fluorescence per area (in squared micromiters) |
+| CTFperAreaUnit | Corrected total fluorescence per area (in squared micrometers) |
 | Nuclei_Count | Number of detected nuclei |
 | CTFperNuclei | Average Corrected total fluorescence per nucleous |
 | Status | Success if no errors have been detected. Otherwise the error message of the app. |
@@ -127,10 +122,17 @@ $$
 
 
 ## 🚀 Quick start
-First of all open the app and select the directory were you store the images that you want to analyze.
+First of all open the `Shiny` folder with RStudio and open the `app.R` file. Then, press the `Run App` button on the top right corner of the `app.R` window, this will open the app.
+
+<p align="center">
+<img src="Help_images/RStudio.png" align="center" />
+</p>
+
+
+Once you have opened the app select the directory were you store the images that you want to analyze.
 
 ### β-gal background fluorescence calculation
-Before you start to analyze your experimental image, you should measure background intensity. You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris), or zooming to an area without cells or artifacts, and using the **“Get”** button next to the background input field to automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
+Before you start to analyze your experimental image, you should measure background intensity. You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris), or zooming to an area without cells or artifacts, and using the **“Get”** button next to the background input field to automatically capture the background MFI. However, background MFI can also be entered manually using the input field.
 
 ### Threshold adjustment
 After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the β-gal threshold but you can also use it to adjust your nuclei threshold. The β-gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the percentage of selected area close to 0 (this value is displayed below the image).
