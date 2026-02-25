@@ -1,4 +1,4 @@
-FAB-gal is an interactive tool for the analysis of the senescence-associated X-Gal beta-galactosidase assay recorded using the natural fluorescence of the X-Gal product indigo in a wide-field fluorescence microscope, as described in [Tartiere et al](paper%20link). This tool expects single or multichannel tiff files containing the fluorescence image of the SABGAL assay, and, optionally, the fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The interactive interface allows users to set thresholds and other settings and carry out measurements of individual files or run batch analyses of multiple images. This application is designed for running FAB-gal in a reduce number of images, if you want to use our method in a large set of images (more than 50) you may consider to use the [Computational pipeline]] that we have designed fo this purpose.
+FAβ-gal is an interactive tool for the analysis of the senescence-associated X-Gal beta-galactosidase assay recorded using the natural fluorescence of the X-Gal product indigo in a wide-field fluorescence microscope, as described in [Tartiere et al](paper%20link). This tool expects single or multichannel tiff files containing the fluorescence image of the SABGAL assay, and, optionally, the fluorescence image of a nuclear marker (e.g. DAPI or Hoeschst). The interactive interface allows users to set thresholds and other settings and carry out measurements of individual files or run batch analyses of multiple images. This application is designed for running FAβ-gal in a reduce number of images, if you want to use our method in a large set of images (more than 50) you may consider to use the [Computational pipeline]] that we have designed fo this purpose.
 
 - [⬇️ Download](#️-download)
 - [📝 User guide](#-user-guide)
@@ -8,12 +8,12 @@ FAB-gal is an interactive tool for the analysis of the senescence-associated X-G
   - [Single image and batch analysis](#single-image-and-batch-analysis)
   - [Results section](#results-section)
 - [🚀 Quick start](#-quick-start)
-  - [B-gal background fluorescence calculation](#b-gal-background-fluorescence-calculation)
+  - [β-gal background fluorescence calculation](#β-gal-background-fluorescence-calculation)
   - [Threshold adjustment](#threshold-adjustment)
   - [Execution](#execution)
 
 ## ⬇️ Download
-First of all download FAB-gal desktop application for your operative system
+First of all download FAβ-gal desktop application for your operative system
 
 Windows app
 
@@ -23,7 +23,7 @@ Linux app
 
 ## 📝 User guide
 
-Here we describe the different functionalities of FAB-gal app
+Here we describe the different functionalities of FAβ-gal app
 
 ### Input files section
 <p align="center">
@@ -129,14 +129,14 @@ $$
 ## 🚀 Quick start
 First of all open the app and select the directory were you store the images that you want to analyze.
 
-### B-gal background fluorescence calculation
+### β-gal background fluorescence calculation
 Before you start to analyze your experimental image, you should measure background intensity. You can easily do it using the app, loading a background image (an image taken with the same settings but with no cells or debris), or zooming to an area without cells or artifacts, and using the **“Get”** button next to the background input field to automaitcally capture the background MFI. However, background MFI can also be entered manually using the input field.
 
 ### Threshold adjustment
-After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the b-gal threshold but you can also use it to adjust your nuclei threshold. The B-Gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the percentage of selected area close to 0 (this value is displayed below the image).
+After setting the background MFI you should load your negative control image, that is an image of cells with nuclear staining but no stained with X-gal. You should use this image to adjust the β-gal threshold but you can also use it to adjust your nuclei threshold. The β-gal threshold is used to correct cell autofluorescence, that is to distinguish the positive signal, so after loading your negative control image you should set it to a value that makes the percentage of selected area close to 0 (this value is displayed below the image).
 
 ⚠️ **NOTE** ⚠️: is not desirable to achieve 0 in your negative control because usually this implies setting a threshold that is to restrictive and will make you lose information. It is advisable to use also a positive control to determine a reasonable threshold and avoid this problem.
 
 ### Execution
-Once you have set nuclei and b-gal thresholds you just have to click on **“Measure”** to run FAB-gal in your current image or click on **“Run for all images”** and save your results
+Once you have set nuclei and β-gal thresholds you just have to click on **“Measure”** to run FAβ-gal in your current image or click on **“Run for all images”** and save your results
 
