@@ -32,7 +32,7 @@ And then:
 docker run \
 -p 3838:3838 \
 -v FOLDER_PATH:/home/ \
-ghcr.io/gencanagelab/fab-gal:main
+ghcr.io/gencanagelab/fab-gal:latest
 ````
 Change `FOLDER_PATH` to an absolute path to a folder you wish to mount in the Docker (eg. input images folder, home folder). After running the command, just open `http://localhost:3838` in a web browser to open the app.
 
