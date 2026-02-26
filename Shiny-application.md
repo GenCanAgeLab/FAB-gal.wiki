@@ -23,7 +23,7 @@ Then, simply open the Shiny R project. R will then install the `renv` package. A
 If preferred, there is also a Docker image available with the Shiny app. First, install [Docker Desktop](https://www.docker.com/products/docker-desktop/) or daemon-free container tools like [Podman Desktop](https://podman.io). To download the Docker image, just use:
 
 ```
-docker pull ghcr.io/gencanagelab/fab-gal:main
+docker pull ghcr.io/gencanagelab/fab-gal:latest
 ````
 
 And then:
