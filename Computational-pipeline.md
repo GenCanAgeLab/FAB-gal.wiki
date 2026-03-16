@@ -70,7 +70,7 @@ Path to tab-separated file with 2 columns: "File" (filenames of images) and "Ind
 | image_004.tif  | B01        |
 | image_005.tif  | B01        |
 
-<div>
+</div>
 
 - **out_path**:\
 Output folder where the results folder will be generated.
