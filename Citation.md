@@ -1,1 +1,1 @@
-If you have used FAβ-gal for your research please cite our [paper](https://www.biorxiv.org/content/10.64898/2026.02.27.707795v2)
+If you have used FAβ-gal for your research please cite our [paper](https://www.nature.com/articles/s41514-026-00501-7)
